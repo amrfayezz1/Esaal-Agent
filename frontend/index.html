@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="ESAAL - Online consultations with certified experts in mental health, nutrition, and wellness.">
+    <title>ESAAL - Expert Consultations Online</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Tajawal:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="shortcut icon"
+        href="https://afiles.in.webengage.com/in~11b5642d2/4dc3b651-8879-4288-b6de-0a1e5de7315b.png" type="image/png">
+    <link rel="stylesheet" href="/static/styles.css">
+    <!-- font-awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">
+                    <i class="fa-solid fa-comment" style="color: #004d4d;"></i>
+                </span>
+                <span class="logo-text" data-i18n="logo.text">ESAAL</span>
+            </a>
+            <div class="nav-links">
+                <a href="#services" data-i18n="nav.services">Services</a>
+                <a href="#how-it-works" data-i18n="nav.howItWorks">How It Works</a>
+                <a href="#about" data-i18n="nav.about">About</a>
+                <a href="#contact" data-i18n="nav.contact">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <!-- Language Switcher -->
+                <div class="language-switcher">
+                    <button id="lang-en" class="lang-btn active" data-lang="en">
+                        <img src="/static/flags/en.png" alt="English" class="lang-flag">
+                        <span>EN</span>
+                    </button>
+                    <button id="lang-ar" class="lang-btn" data-lang="ar">
+                        <img src="/static/flags/sa.png" alt="العربية" class="lang-flag">
+                        <span>ع</span>
+                    </button>
+                </div>
+                <button class="btn btn-outline" data-i18n="nav.signIn">Sign In</button>
+                <button class="btn btn-primary" data-i18n="nav.getStarted">Get Started</button>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="hero-badge" data-i18n="hero.badge">🌟 Trusted by 1M+ Users</span>
+                <h1>
+                    <span data-i18n="hero.title">Expert Consultations</span><br>
+                    <span class="gradient-text" data-i18n="hero.titleHighlight">At Your Fingertips</span>
+                </h1>
+                <p class="hero-description" data-i18n="hero.description">
+                    Connect with certified professionals in mental health, nutrition,
+                    family counseling, and wellness. Get personalized guidance through
+                    video, voice, or text consultations.
+                </p>
+                <div class="hero-cta">
+                    <button id="book-consultation-btn" class="btn btn-primary btn-lg"
+                        data-i18n="hero.bookConsultation">Book a Consultation</button>
+                    <button class="btn btn-ghost btn-lg">
+                        <span class="play-icon">▶</span>
+                        <span data-i18n="hero.watchVideo">Watch How It Works</span>
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label" data-i18n="hero.stats.experts">Expert Consultants</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">1M+</span>
+                        <span class="stat-label" data-i18n="hero.stats.consultations">Consultations</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">4.9★</span>
+                        <span class="stat-label" data-i18n="hero.stats.rating">User Rating</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-card">
+                    <div class="card-header">
+                        <div class="avatar-group">
+                            <div class="avatar" style="background: linear-gradient(135deg, #667eea, #764ba2);">👩‍⚕️
+                            </div>
+                            <div class="avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c);">👨‍💼
+                            </div>
+                            <div class="avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">👩‍🔬
+                            </div>
+                        </div>
+                        <span class="online-badge" data-i18n="hero.card.online">● 50+ Online Now</span>
+                    </div>
+                    <div class="card-content">
+                        <h3 data-i18n="hero.card.title">Ready to Help</h3>
+                        <p data-i18n="hero.card.description">Our experts are available 24/7 for your consultation needs.
+                        </p>
+                    </div>
+                </div>
+                <div class="floating-card card-1">
+                    <span class="emoji">🧠</span>
+                    <span data-i18n="services.mentalHealth.title">Mental Health</span>
+                </div>
+                <div class="floating-card card-2">
+                    <span class="emoji">🥗</span>
+                    <span data-i18n="services.nutrition.title">Nutrition</span>
+                </div>
+                <div class="floating-card card-3">
+                    <span class="emoji">👨‍👩‍👧</span>
+                    <span data-i18n="services.family.title">Family</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                    d="M0 60L48 55C96 50 192 40 288 45C384 50 480 70 576 75C672 80 768 70 864 60C960 50 1056 40 1152 45C1248 50 1344 70 1392 80L1440 90V120H1392C1344 120 1248 120 1152 120C1056 120 960 120 864 120C768 120 672 120 576 120C480 120 384 120 288 120C192 120 96 120 48 120H0V60Z"
+                    fill="white" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge" data-i18n="services.badge">Our Services</span>
+                <h2>
+                    <span data-i18n="services.title">Comprehensive Care for</span><br>
+                    <span class="gradient-text" data-i18n="services.titleHighlight">Your Wellbeing</span>
+                </h2>
+                <p data-i18n="services.subtitle">Choose from our wide range of consultation services tailored to your
+                    needs.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                        🧠
+                    </div>
+                    <h3 data-i18n="services.mentalHealth.title">Mental Health</h3>
+                    <p data-i18n="services.mentalHealth.description">Connect with licensed therapists and counselors for
+                        depression, anxiety, stress management, and
+                        more.</p>
+                    <a href="#" class="service-link" data-i18n="services.learnMore">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon" style="background: linear-gradient(135deg, #11998e, #38ef7d);">
+                        🥗
+                    </div>
+                    <h3 data-i18n="services.nutrition.title">Nutrition</h3>
+                    <p data-i18n="services.nutrition.description">Get personalized diet plans and nutritional advice
+                        from certified dietitians and nutritionists.
+                    </p>
+                    <a href="#" class="service-link" data-i18n="services.learnMore">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+                        👨‍👩‍👧
+                    </div>
+                    <h3 data-i18n="services.family.title">Family Counseling</h3>
+                    <p data-i18n="services.family.description">Navigate family challenges with expert guidance on
+                        parenting, relationships, and communication.
+                    </p>
+                    <a href="#" class="service-link" data-i18n="services.learnMore">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+                        🏥
+                    </div>
+                    <h3 data-i18n="services.medical.title">Medical Consultation</h3>
+                    <p data-i18n="services.medical.description">General medical advice and second opinions from
+                        qualified healthcare professionals.</p>
+                    <a href="#" class="service-link" data-i18n="services.learnMore">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon" style="background: linear-gradient(135deg, #fa709a, #fee140);">
+                        🧘
+                    </div>
+                    <h3 data-i18n="services.wellness.title">Wellness Coaching</h3>
+                    <p data-i18n="services.wellness.description">Achieve your wellness goals with personalized coaching
+                        on lifestyle, fitness, and mindfulness.
+                    </p>
+                    <a href="#" class="service-link" data-i18n="services.learnMore">Learn More →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon" style="background: linear-gradient(135deg, #a8edea, #fed6e3);">
+                        <i class="fa-solid fa-comment" style="color: #fff;"></i>
+                    </div>
+                    <h3 data-i18n="services.support.title">24/7 Support</h3>
+                    <p data-i18n="services.support.description">Round-the-clock access to support services for urgent
+                        consultation needs.</p>
+                    <a href="#" class="service-link" data-i18n="services.learnMore">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge" data-i18n="howItWorks.badge">How It Works</span>
+                <h2>
+                    <span data-i18n="howItWorks.title">Start Your Journey in</span><br>
+                    <span class="gradient-text" data-i18n="howItWorks.titleHighlight">3 Simple Steps</span>
+                </h2>
+            </div>
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3 data-i18n="howItWorks.step1.title">Choose Your Service</h3>
+                        <p data-i18n="howItWorks.step1.description">Browse our categories and select the type of
+                            consultation you need.</p>
+                    </div>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3 data-i18n="howItWorks.step2.title">Pick Your Expert</h3>
+                        <p data-i18n="howItWorks.step2.description">View profiles, ratings, and specializations to find
+                            the perfect match.</p>
+                    </div>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3 data-i18n="howItWorks.step3.title">Start Consulting</h3>
+                        <p data-i18n="howItWorks.step3.description">Connect via video, voice, or text at your preferred
+                            time.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="about" class="why-us">
+        <div class="container">
+            <div class="why-us-grid">
+                <div class="why-us-content">
+                    <span class="section-badge" data-i18n="whyUs.badge">Why Choose ESAAL</span>
+                    <h2>
+                        <span data-i18n="whyUs.title">Your Trusted Partner for</span><br>
+                        <span class="gradient-text" data-i18n="whyUs.titleHighlight">Expert Care</span>
+                    </h2>
+                    <div class="features-list">
+                        <div class="feature">
+                            <div class="feature-icon">✓</div>
+                            <div>
+                                <h4 data-i18n="whyUs.features.verified.title">Verified Experts</h4>
+                                <p data-i18n="whyUs.features.verified.description">All our consultants are certified and
+                                    thoroughly vetted.</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">✓</div>
+                            <div>
+                                <h4 data-i18n="whyUs.features.privacy.title">Complete Privacy</h4>
+                                <p data-i18n="whyUs.features.privacy.description">Your consultations are confidential
+                                    and secure.</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">✓</div>
+                            <div>
+                                <h4 data-i18n="whyUs.features.scheduling.title">Flexible Scheduling</h4>
+                                <p data-i18n="whyUs.features.scheduling.description">Book appointments that fit your
+                                    schedule, 24/7.</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">✓</div>
+                            <div>
+                                <h4 data-i18n="whyUs.features.payment.title">Multiple Payment Options</h4>
+                                <p data-i18n="whyUs.features.payment.description">Pay securely with cards, digital
+                                    wallets, or insurance.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="why-us-visual">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p data-i18n="whyUs.testimonial.quote">"ESAAL helped me find the perfect therapist. The platform
+                            is easy to use and the
+                            consultations are professional."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">S</div>
+                            <div>
+                                <strong data-i18n="whyUs.testimonial.author">Sarah M.</strong>
+                                <span data-i18n="whyUs.testimonial.role">Mental Health Client</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 data-i18n="cta.title">Ready to Start Your Wellness Journey?</h2>
+                <p data-i18n="cta.description">Book your first consultation today and take the first step towards better
+                    wellbeing.</p>
+                <button class="btn btn-white btn-lg" data-i18n="cta.button">Get Started Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">
+                            <i class="fa-solid fa-comment" style="color: #fff;"></i>
+                        </span>
+                        <span class="logo-text">ESAAL</span>
+                    </a>
+                    <p data-i18n="footer.tagline">Connecting you with expert consultants for a healthier, happier life.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer.services.title">Services</h4>
+                    <ul>
+                        <li><a href="#" data-i18n="services.mentalHealth.title">Mental Health</a></li>
+                        <li><a href="#" data-i18n="services.nutrition.title">Nutrition</a></li>
+                        <li><a href="#" data-i18n="services.family.title">Family Counseling</a></li>
+                        <li><a href="#" data-i18n="footer.services.medical">Medical</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer.company.title">Company</h4>
+                    <ul>
+                        <li><a href="#" data-i18n="footer.company.about">About Us</a></li>
+                        <li><a href="#" data-i18n="footer.company.careers">Careers</a></li>
+                        <li><a href="#" data-i18n="footer.company.blog">Blog</a></li>
+                        <li><a href="#" data-i18n="footer.company.press">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer.support.title">Support</h4>
+                    <ul>
+                        <li><a href="#" data-i18n="footer.support.helpCenter">Help Center</a></li>
+                        <li><a href="#" data-i18n="footer.support.contact">Contact Us</a></li>
+                        <li><a href="#" data-i18n="footer.support.privacy">Privacy Policy</a></li>
+                        <li><a href="#" data-i18n="footer.support.terms">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer.copyright">&copy; 2024 ESAAL. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot FAB (Floating Action Button) -->
+    <div id="chatbot-container">
+        <!-- Chat popup message (appears after 3 seconds) -->
+        <div id="chat-popup" class="chat-popup hidden">
+            <button class="popup-close" aria-label="Close">&times;</button>
+            <p data-i18n="chat.popup">👋 Hi! Need help? I'm here to assist you with bookings and questions!</p>
+        </div>
+
+        <!-- FAB Button -->
+        <button id="chat-fab" class="chat-fab" aria-label="Open chat">
+            <span class="fab-icon chat-icon">
+                <i class="fa-solid fa-comment" style="color: #fff;"></i>
+            </span>
+            <span class="fab-icon close-icon hidden">✕</span>
+        </button>
+
+        <!-- Chat Widget (hidden by default) -->
+        <div id="chat-widget" class="chat-widget hidden">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="chat-avatar">🤖</div>
+                    <div>
+                        <h4 data-i18n="chat.assistant">ESAAL Assistant</h4>
+                    </div>
+                </div>
+                <div class="chat-header-actions">
+                    <button id="chat-tts-toggle" class="chat-header-btn" aria-label="Toggle voice"
+                        title="Enable voice reading">
+                        <i class="fa-solid fa-volume-xmark" style="color: #fff;"></i>
+                    </button>
+                    <button id="chat-restart" class="chat-header-btn" aria-label="Restart chat"
+                        title="Start new conversation">
+                        <i class="fa-solid fa-rotate" style="color: #fff;"></i>
+                    </button>
+                    <button id="chat-minimize" class="chat-header-btn" aria-label="Minimize" title="Minimize">
+                        <i class="fa-solid fa-minus" style="color: #fff;"></i>
+                    </button>
+                </div>
+            </div>
+            <div id="chat-messages" class="chat-messages">
+                <!-- Messages will be added here by JavaScript -->
+            </div>
+            <div class="chat-input-container">
+                <textarea id="chat-input" placeholder="Type your message..." data-i18n-placeholder="chat.placeholder"
+                    rows="1" autocomplete="off"></textarea>
+                <button id="chat-send" class="chat-send" aria-label="Send">
+                    <span>➤</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/i18n.js"></script>
+    <script src="/static/chat.js"></script>
+</body>
+
+</html>

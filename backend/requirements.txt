@@ -1,0 +1,25 @@
+# Core Framework
+fastapi
+uvicorn
+python-multipart
+
+# LLM & AI (Google Gemini - Free Tier)
+google-generativeai
+langchain
+langchain-google-genai
+langchain-community
+
+# Vector Database & Embeddings
+chromadb
+
+# PDF Processing
+pypdf
+pdfplumber
+
+# Data Handling
+pandas
+python-dotenv
+
+# HTTP Client
+httpx
+aiohttp

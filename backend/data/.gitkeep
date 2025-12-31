@@ -1,0 +1,3 @@
+# This directory stores runtime data:
+# - message_log.csv (conversation logs)
+# - chroma_db/ (vector database)
